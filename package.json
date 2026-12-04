@@ -1,0 +1,20 @@
+{
+  "name": "rig-web-ui",
+  "version": "0.1.0",
+  "description": "Tiny zero-dependency web UI for RigWorks documents.",
+  "type": "module",
+  "main": "./src/rig-ui.mjs",
+  "exports": {
+    ".": "./src/rig-ui.mjs",
+    "./css": "./src/rig-ui.css"
+  },
+  "files": [
+    "src/",
+    "README.md"
+  ],
+  "scripts": {
+    "test": "node --test test/*.test.mjs",
+    "size": "node tools/size.mjs"
+  },
+  "license": "MIT"
+}
