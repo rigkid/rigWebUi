@@ -1,10 +1,10 @@
 # rigWebUi
 
-[preview](preview.png)
-
 Tiny, zero-dependency web UI library for [RigWorks](https://github.com/rigkid/RigWorks) documents.
 
-Designed so **ESP32 AP web pages** (`RigKit/examples/example-esp32`), **RigViewer**, and **RigPlayer** speak the exact same `rig.ui.*` grammar with one cohesive look and an ~8 KB gzipped (unminified) flash footprint.
+![preview](preview.png)
+
+Designed so **ESP32 AP web pages** (`RigKit/examples/example-esp32`), [**RigViewer**](https://github.com/rigkid/RigViewer), and [**RigPlayer**](https://github.com/rigkid/RigPlayer) speak the exact same `rig.ui.*` grammar with one cohesive look and an ~8 KB gzipped (unminified) flash footprint.
 
 ## What it ships
 
